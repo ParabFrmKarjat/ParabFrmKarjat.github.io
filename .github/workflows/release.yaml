@@ -1,0 +1,52 @@
+# Release = a pull request from dev into main. GitHub Pages publishes main by itself;
+# this workflow checks the pull request, then confirms the live site after the merge.
+name: Release
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.event.pull_request.number || 'live' }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Release checks
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Only dev or hotfix/* may be released
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+        run: |
+          if [ "$HEAD_REPO" = "$GITHUB_REPOSITORY" ]; then
+            case "$HEAD_REF" in dev|hotfix/*) exit 0 ;; esac
+          fi
+          echo "::error::Pull requests into main must come from dev or hotfix/* in this repository."
+          exit 1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Check the site
+        run: node .github/scripts/check-site.mjs HEAD^1
+
+  verify:
+    name: Verify live site
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Wait for GitHub Pages to serve this commit
+        run: node .github/scripts/verify-live.mjs 600
