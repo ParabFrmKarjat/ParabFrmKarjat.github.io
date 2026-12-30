@@ -26,11 +26,11 @@
     if (menuIsOpen() && !event.target.closest(".header")) setMenu(false);
   });
 
-  // Sticky Call and WhatsApp bar: hidden only while the same buttons are visible in the hero
+  // Sticky call bar: hidden only while the call button in the hero is visible
   const callBar = document.querySelector(".call-bar");
   new IntersectionObserver(([entry]) => {
     callBar.classList.toggle("is-hidden", entry.isIntersecting);
-  }).observe(document.querySelector(".hero .actions"));
+  }).observe(document.querySelector(".hero .button-call"));
 
   // Photo viewer: every <a data-caption="…"> on the page opens in it, in page order
   const links = [...document.querySelectorAll("a[data-caption]")];

@@ -24,13 +24,24 @@
 :root {
   color-scheme: light;
 
-  --leaf-deep: #153a22; /* dark green bands, headings */
-  --leaf: #23603a; /* icons, links, buttons on light bands */
-  --cream: #fdf7e7; /* page background */
-  --sand: #f4e8cb; /* second light band */
-  --gold: #ffc107; /* the yellow from the original site */
-  --ink: #1c2a1e;
-  --soft: #46543f; /* secondary text */
+  /* Colours. Change them here and the whole page follows. */
+  --page: #ffffff; /* page background */
+  --tint: #e9f4f6; /* every second band */
+  --ink: #12303a; /* text */
+  --soft: #456069; /* lighter text */
+  --head: #0a4254; /* headings */
+  --line: rgb(10 66 84 / 0.16);
+  --deep: #0b4f64; /* strong bands: top, gallery, booking */
+  --on-deep: #ffffff;
+  --glow: #ffcf96; /* prices and phone number on strong bands */
+  --line-deep: rgb(255 255 255 / 0.22);
+  --accent: #0c7489; /* icons and plain buttons */
+  --on-accent: #ffffff;
+  --bright: #c5e8ec; /* quick facts and food */
+  --on-bright: #0a3f50;
+  --call: #ff7d3b; /* call buttons only, so that calling always stands out */
+  --call-hover: #ff965f;
+  --on-call: #2a1003;
 
   --display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
   --body: "Mukta", system-ui, "Segoe UI", Roboto, sans-serif;
@@ -58,7 +69,7 @@ html:has(dialog[open]) {
 
 body {
   margin: 0;
-  background: var(--cream);
+  background: var(--page);
   color: var(--ink);
   font: 400 1.125rem/1.6 var(--body);
   overflow-x: clip;
@@ -109,7 +120,7 @@ h3 {
 }
 
 h2 {
-  color: var(--leaf-deep);
+  color: var(--head);
   font-size: clamp(2.1rem, 1.6rem + 2.2vw, 3.25rem);
   font-weight: 800;
 }
@@ -120,7 +131,7 @@ h3 {
 }
 
 :focus-visible {
-  outline: 3px solid var(--leaf);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -130,7 +141,7 @@ h3 {
 .booking :focus-visible,
 .call-bar :focus-visible,
 .viewer :focus-visible {
-  outline-color: var(--gold);
+  outline-color: var(--glow);
 }
 
 /* Keeps "Home-cooked" and "check-out" from breaking at the hyphen */
@@ -158,8 +169,8 @@ h3 {
   padding-block: clamp(56px, 8vw, 104px);
 }
 
-.sand {
-  background: var(--sand);
+.tint {
+  background: var(--tint);
 }
 
 .lead {
@@ -175,8 +186,8 @@ h3 {
   top: -80px;
   z-index: 60;
   padding: 10px 18px;
-  background: var(--gold);
-  color: var(--leaf-deep);
+  background: var(--head);
+  color: var(--page);
   font-weight: 600;
 }
 
@@ -185,12 +196,6 @@ h3 {
 }
 
 /* Buttons */
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
 
 .button {
   display: inline-flex;
@@ -207,32 +212,40 @@ h3 {
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
-.button-gold {
-  background: var(--gold);
-  color: var(--leaf-deep);
+.button-call {
+  gap: 14px;
+  min-height: 74px;
+  padding: 8px 36px 8px 28px;
+  background: var(--call);
+  color: var(--on-call);
+  font-size: 1.55rem;
+  line-height: 1.12;
+  text-align: left;
 }
 
-.button-gold:hover {
-  background: #ffd24d;
+.button-call:hover {
+  background: var(--call-hover);
 }
 
-.button-line {
-  border-color: currentColor;
+.button-call .icon {
+  width: 34px;
+  height: 34px;
 }
 
-.button-line:hover {
-  background: var(--cream);
-  border-color: var(--cream);
-  color: var(--leaf-deep);
+.call-number {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
-.button-leaf {
-  background: var(--leaf);
-  color: var(--cream);
+.button-plain {
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
-.button-leaf:hover {
-  background: var(--leaf-deep);
+.button-plain:hover {
+  background: var(--head);
 }
 
 /* Header */
@@ -242,8 +255,8 @@ h3 {
   top: 0;
   z-index: 40;
   padding-top: env(safe-area-inset-top);
-  background: var(--cream);
-  box-shadow: 0 1px 0 rgb(21 58 34 / 0.14);
+  background: var(--page);
+  box-shadow: 0 1px 0 var(--line);
 }
 
 .header .wrap {
@@ -258,7 +271,7 @@ h3 {
   align-items: center;
   gap: 10px;
   min-height: 44px;
-  color: var(--leaf-deep);
+  color: var(--head);
   font: 800 1.5rem/1 var(--display);
   text-decoration: none;
   white-space: nowrap;
@@ -267,6 +280,14 @@ h3 {
 .brand svg {
   width: 32px;
   height: 32px;
+}
+
+.brand path {
+  stroke: var(--head);
+}
+
+.brand .roof {
+  stroke: var(--accent);
 }
 
 .brand span {
@@ -282,7 +303,7 @@ h3 {
   padding: 0 10px;
   border: 0;
   background: none;
-  color: var(--leaf-deep);
+  color: var(--head);
   font: 700 1.1rem/1 var(--display);
   cursor: pointer;
 }
@@ -303,14 +324,14 @@ h3 {
   display: flex;
   align-items: center;
   min-height: 44px;
-  color: var(--leaf-deep);
+  color: var(--head);
   font-weight: 600;
   text-decoration: none;
 }
 
 .nav a:not(.button):hover {
   text-decoration: underline;
-  text-decoration-color: var(--gold);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 3px;
   text-underline-offset: 6px;
 }
@@ -349,9 +370,9 @@ h3 {
     max-height: calc(100dvh - var(--bar));
     padding-inline: var(--gutter);
     overflow-y: auto;
-    border-top: 1px solid rgb(21 58 34 / 0.14);
-    background: var(--cream);
-    box-shadow: 0 16px 24px rgb(21 58 34 / 0.3);
+    border-top: 1px solid var(--line);
+    background: var(--page);
+    box-shadow: 0 16px 24px rgb(0 0 0 / 0.25);
   }
 
   .js .nav ul {
@@ -360,7 +381,7 @@ h3 {
   }
 
   .js .nav li + li {
-    border-top: 1px solid rgb(21 58 34 / 0.14);
+    border-top: 1px solid var(--line);
   }
 
   .js .nav a:not(.button) {
@@ -375,8 +396,8 @@ h3 {
   display: grid;
   grid-template-rows: minmax(250px, 1fr) auto;
   min-height: min(calc(100svh - var(--bar)), 900px);
-  background: var(--leaf-deep);
-  color: var(--cream);
+  background: var(--deep);
+  color: var(--on-deep);
 }
 
 .hero-photo {
@@ -415,13 +436,9 @@ h3 {
   text-wrap: pretty;
 }
 
-.hero .actions {
+.hero .button-call {
+  display: flex;
   margin-top: 20px;
-}
-
-.hero .button {
-  flex: 1 1 auto;
-  padding-inline: 18px;
 }
 
 .hours {
@@ -432,8 +449,8 @@ h3 {
 /* Quick facts */
 
 .facts {
-  background: var(--gold);
-  color: var(--leaf-deep);
+  background: var(--bright);
+  color: var(--on-bright);
 }
 
 .facts ul {
@@ -512,7 +529,7 @@ h3 {
 .amenities .icon {
   width: 34px;
   height: 34px;
-  color: var(--leaf);
+  color: var(--accent);
 }
 
 .photo {
@@ -520,7 +537,7 @@ h3 {
   display: block;
   overflow: hidden;
   border-radius: var(--radius);
-  background: rgb(21 58 34 / 0.15);
+  background: var(--line);
 }
 
 .photo img {
@@ -556,8 +573,8 @@ h3 {
   bottom: 8px;
   padding: 2px 10px;
   border-radius: 999px;
-  background: var(--cream);
-  color: var(--leaf-deep);
+  background: var(--page);
+  color: var(--head);
   font-size: clamp(0.875rem, 0.7rem + 0.8vw, 1rem);
   font-weight: 600;
   line-height: 1.6;
@@ -567,13 +584,17 @@ h3 {
 /* Photo gallery */
 
 .photos {
-  background: var(--leaf-deep);
-  color: var(--cream);
+  background: var(--deep);
+  color: var(--on-deep);
 }
 
 .photos h2,
 .booking h2 {
-  color: var(--cream);
+  color: var(--on-deep);
+}
+
+.food h2 {
+  color: var(--on-bright);
 }
 
 .photos .lead {
@@ -604,7 +625,8 @@ h3 {
 /* Food */
 
 .food {
-  background: var(--gold);
+  background: var(--bright);
+  color: var(--on-bright);
 }
 
 .food .wrap {
@@ -613,14 +635,13 @@ h3 {
 }
 
 .food .lead {
-  color: var(--ink);
+  color: inherit;
 }
 
 .diet {
   display: flex;
   flex-wrap: wrap;
   gap: 14px 36px;
-  color: var(--leaf-deep);
   font: 800 clamp(1.9rem, 1.4rem + 2vw, 2.8rem) / 1 var(--display);
 }
 
@@ -673,18 +694,18 @@ h3 {
   align-content: center;
   gap: 2px 16px;
   padding-block: 16px;
-  border-top: 2px solid var(--sand);
+  border-top: 2px solid var(--line);
 }
 
 .places .icon {
   grid-row: span 2;
   width: 40px;
   height: 40px;
-  color: var(--leaf);
+  color: var(--accent);
 }
 
 .places h3 {
-  color: var(--leaf-deep);
+  color: var(--head);
 }
 
 .places p {
@@ -697,8 +718,8 @@ h3 {
   margin-top: 40px;
   padding: 28px clamp(18px, 4vw, 44px) 32px;
   border-radius: var(--radius);
-  background: var(--leaf-deep);
-  color: var(--cream);
+  background: var(--deep);
+  color: var(--on-deep);
 }
 
 .season p {
@@ -723,21 +744,21 @@ h3 {
   height: 16px;
   margin-bottom: 9px;
   border-radius: 4px;
-  background: rgb(253 247 231 / 0.2);
+  background: var(--line-deep);
 }
 
 .months .good,
 .months .half {
-  color: var(--gold);
+  color: var(--glow);
 }
 
 .months .good::before {
-  background: var(--gold);
+  background: var(--glow);
 }
 
 /* Good from the middle of the month */
 .months .half::before {
-  background: linear-gradient(90deg, rgb(253 247 231 / 0.2) 50%, var(--gold) 50%);
+  background: linear-gradient(90deg, var(--line-deep) 50%, var(--glow) 50%);
 }
 
 /* Prices */
@@ -751,16 +772,16 @@ h3 {
 .price {
   padding: 26px clamp(22px, 3.2vw, 44px) 28px;
   border-radius: var(--radius);
-  background: var(--cream);
+  background: var(--page);
 }
 
 .price h3 {
-  color: var(--leaf-deep);
+  color: var(--head);
 }
 
 .price-weekend {
-  background: var(--leaf-deep);
-  color: var(--cream);
+  background: var(--deep);
+  color: var(--on-deep);
 }
 
 .price-weekend h3 {
@@ -773,12 +794,12 @@ h3 {
   align-items: baseline;
   gap: 6px 14px;
   margin-block: 10px 14px;
-  color: var(--leaf-deep);
+  color: var(--head);
   font: 800 clamp(3.4rem, 2.4rem + 4.4vw, 5.4rem) / 0.95 var(--display);
 }
 
 .price-weekend .amount {
-  color: var(--gold);
+  color: var(--glow);
 }
 
 .amount small {
@@ -787,7 +808,7 @@ h3 {
 }
 
 .price-weekend .amount small {
-  color: var(--cream);
+  color: var(--on-deep);
 }
 
 .price-notes {
@@ -809,10 +830,10 @@ h3 {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: var(--leaf);
+  background: var(--accent);
 }
 
-.prices .actions {
+.prices .button-call {
   margin-top: 28px;
 }
 
@@ -839,11 +860,11 @@ h3 {
   grid-row: span 2;
   width: 40px;
   height: 40px;
-  color: var(--leaf);
+  color: var(--accent);
 }
 
 .ways h3 {
-  color: var(--leaf-deep);
+  color: var(--head);
 }
 
 .map {
@@ -851,7 +872,7 @@ h3 {
   overflow: hidden;
   min-height: 340px;
   border-radius: var(--radius);
-  background: var(--sand);
+  background: var(--tint);
 }
 
 .map iframe {
@@ -870,11 +891,11 @@ h3 {
 }
 
 .faq details {
-  border-top: 2px solid rgb(21 58 34 / 0.16);
+  border-top: 2px solid var(--line);
 }
 
 .faq details:last-child {
-  border-bottom: 2px solid rgb(21 58 34 / 0.16);
+  border-bottom: 2px solid var(--line);
 }
 
 .faq summary {
@@ -884,7 +905,7 @@ h3 {
   gap: 16px;
   min-height: 60px;
   padding-block: 10px;
-  color: var(--leaf-deep);
+  color: var(--head);
   font: 700 1.25rem/1.2 var(--display);
   cursor: pointer;
   list-style: none;
@@ -907,12 +928,21 @@ h3 {
   padding-bottom: 20px;
 }
 
+/* The phone number inside an answer: easy to tap without spreading the lines */
+.faq details a {
+  display: inline-block;
+  margin-block: -9px;
+  padding-block: 9px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
 /* Booking and contact */
 
 .booking {
   padding-block: 0 40px;
-  background: var(--leaf-deep);
-  color: var(--cream);
+  background: var(--deep);
+  color: var(--on-deep);
 }
 
 .booking .wrap {
@@ -923,7 +953,7 @@ h3 {
 /* On phones the photo runs edge to edge, with the band above showing over the roofline */
 .booking-photo {
   margin-inline: calc(-1 * var(--gutter));
-  background: var(--sand);
+  background: var(--tint);
 }
 
 .booking-photo img {
@@ -958,8 +988,8 @@ h3 {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: var(--cream);
-  color: var(--leaf-deep);
+  background: var(--on-deep);
+  color: var(--deep);
   font: 800 1.4rem/1 var(--display);
 }
 
@@ -967,7 +997,7 @@ h3 {
   display: inline-block;
   margin-top: 26px;
   padding-block: 4px;
-  color: var(--gold);
+  color: var(--glow);
   font: 800 clamp(2.25rem, 1.2rem + 5vw, 4.8rem) / 1.05 var(--display);
   text-decoration: none;
   white-space: nowrap;
@@ -979,7 +1009,7 @@ h3 {
   text-underline-offset: 8px;
 }
 
-.booking .actions {
+.booking .button-call {
   margin-top: 22px;
 }
 
@@ -988,7 +1018,7 @@ h3 {
   gap: 22px;
   margin-top: 6px;
   padding-top: 28px;
-  border-top: 1px solid rgb(253 247 231 / 0.3);
+  border-top: 1px solid var(--line-deep);
 }
 
 .contact strong {
@@ -1009,27 +1039,44 @@ h3 {
   min-height: 44px;
 }
 
-/* Call and WhatsApp bar on phones */
+/* Call bar on phones */
 
 .call-bar {
   position: fixed;
   inset: auto 0 0;
   z-index: 30;
   display: grid;
-  grid-template-columns: 1fr 1.35fr;
-  gap: 10px;
   padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
-  background: var(--leaf-deep);
-  color: var(--cream);
-  box-shadow: 0 -1px 0 rgb(253 247 231 / 0.25), 0 -8px 24px rgb(21 58 34 / 0.3);
+  background: var(--deep);
+  color: var(--on-deep);
+  box-shadow: 0 -1px 0 var(--line-deep), 0 -8px 24px rgb(0 0 0 / 0.25);
   transition: transform 0.25s, visibility 0.25s;
 }
 
-.call-bar .button {
-  padding-inline: 12px;
+.call-bar .button-call {
+  gap: 10px;
+  min-height: 56px;
+  padding: 4px 12px;
+  font-size: 1.35rem;
 }
 
-/* Out of the way while the same buttons are visible in the hero */
+.call-bar .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.call-bar .call-number {
+  display: inline;
+  margin-left: 6px;
+}
+
+@media (max-width: 349px) {
+  .call-bar .call-number {
+    display: none;
+  }
+}
+
+/* Out of the way while the same button is visible in the hero */
 .call-bar.is-hidden {
   transform: translateY(110%);
   visibility: hidden;
@@ -1038,7 +1085,7 @@ h3 {
 @media (max-width: 899px) {
   body {
     padding-bottom: calc(74px + env(safe-area-inset-bottom));
-    background: linear-gradient(var(--leaf-deep), var(--leaf-deep)) bottom / 100% 50vh no-repeat var(--cream);
+    background: linear-gradient(var(--deep), var(--deep)) bottom / 100% 50vh no-repeat var(--page);
   }
 }
 
@@ -1054,8 +1101,8 @@ h3 {
   padding: 0;
   border: 0;
   overflow: hidden;
-  background: #0b1e12;
-  color: var(--cream);
+  background: #111614;
+  color: #fff;
 }
 
 .viewer-track {
@@ -1108,14 +1155,14 @@ h3 {
   height: 50px;
   border: 0;
   border-radius: 50%;
-  background: var(--cream);
-  color: var(--leaf-deep);
+  background: #fff;
+  color: #111614;
   font-size: 1.125rem;
   cursor: pointer;
 }
 
 .viewer button:hover {
-  background: var(--gold);
+  background: #d9dedb;
 }
 
 .viewer button:disabled {
@@ -1153,9 +1200,8 @@ h3 {
 /* Large phones and tablets */
 
 @media (min-width: 600px) {
-  .hero .button {
-    flex: 0 1 auto;
-    padding-inline: 26px;
+  .hero .button-call {
+    display: inline-flex;
   }
 
   .facts li,
@@ -1245,13 +1291,9 @@ h3 {
     font-size: 2.2rem;
   }
 
-  .hero .actions {
-    gap: 8px;
-  }
-
-  .hero .button {
-    padding-inline: 16px;
-    font-size: 1.05rem;
+  .hero .button-call {
+    min-height: 64px;
+    margin-top: 14px;
   }
 }
 
@@ -1292,8 +1334,10 @@ h3 {
     margin-left: 8px;
   }
 
-  .nav .button {
+  .nav .button-call {
+    gap: 10px;
     min-height: 48px;
+    padding: 4px 22px;
     font-size: 1.05rem;
     white-space: nowrap;
   }
@@ -1326,7 +1370,7 @@ h3 {
     font-size: 1.3rem;
   }
 
-  .hero .actions {
+  .hero .button-call {
     margin-top: 30px;
   }
 
