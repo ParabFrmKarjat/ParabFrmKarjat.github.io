@@ -37,9 +37,8 @@
   --line-deep: rgb(28 53 38 / 0.22);
   --accent: #35594a; /* icons and plain buttons */
   --on-accent: #ffffff;
-  --bright: #f5ead3; /* quick facts */
-  --on-bright: #3a2f1a;
-  --food: #c3dabe; /* food band, a step darker than the gallery above it */
+  --bright: #c3dabe; /* quick facts and food, a step darker than the soft green bands above them */
+  --on-bright: #1c3526;
   --call: #117d3c; /* call buttons only, so that calling always stands out */
   --call-hover: #0d6630;
   --on-call: #ffffff;
@@ -622,8 +621,8 @@ h3 {
 /* Food */
 
 .food {
-  background: var(--food);
-  color: var(--head);
+  background: var(--bright);
+  color: var(--on-bright);
 }
 
 .food .wrap {
