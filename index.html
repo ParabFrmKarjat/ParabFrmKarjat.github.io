@@ -1,272 +1,745 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-
-    <title>Parab Farms Karjat</title>
-
-    <!-- CSS FILES -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;300;400;700;900&display=swap"
-      rel="stylesheet"
+    <title>Farmhouse in Karjat with Pool | Parab Farms</title>
+    <meta
+      name="description"
+      content="Parab Farms is a farmhouse in Karjat with pool, garden and cashew orchards, about 80 km from Mumbai. Sleeps up to 16. Call +91 91679 52143 to book."
     />
+    <link rel="canonical" href="https://parabfarmskarjat.in/" />
+    <meta name="theme-color" content="#ffffff" />
 
-    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Picture and text shown when someone shares the link in a chat or on Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Parab Farms, Karjat" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://parabfarmskarjat.in/" />
+    <meta property="og:title" content="Parab Farms: farmhouse in Karjat with pool" />
+    <meta
+      property="og:description"
+      content="Sleeps up to 16. Pool, garden and cashew orchards, about 80 km from Mumbai. Call +91 91679 52143 to book."
+    />
+    <meta property="og:image" content="https://parabfarmskarjat.in/images/share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The swimming pool and farmhouse at Parab Farms, Karjat" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <link href="css/bootstrap-icons.css" rel="stylesheet" />
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="images/icon-96.png" type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="images/icon-180.png" />
 
-    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <link rel="preload" href="fonts/baloo2-600-800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/mukta-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/site.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="js/site.js" defer></script>
 
-    <link href="css/aos.css" rel="stylesheet" />
-
-    <link href="css/templatemo-nomad-force.css" rel="stylesheet" />
+    <!-- Business details for Google. Keep in step with the visible text. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "@id": "https://parabfarmskarjat.in/#farm",
+        "name": "Parab Farms",
+        "slogan": "Feel at Home! Find Your Freedom!",
+        "description": "Farmhouse in Karjat with pool, garden and cashew orchards, about 80 km from Mumbai. Sleeps up to 16 guests.",
+        "url": "https://parabfarmskarjat.in/",
+        "telephone": "+91-91679-52143",
+        "image": [
+          "https://parabfarmskarjat.in/images/share.jpg",
+          "https://parabfarmskarjat.in/images/photos/pool-sunset-1600.webp",
+          "https://parabfarmskarjat.in/images/photos/farmhouse-front-1400.webp"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Kadav-Chandai Road, Village Kadav",
+          "addressLocality": "Karjat",
+          "addressRegion": "Maharashtra",
+          "postalCode": "410201",
+          "addressCountry": "IN"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 18.964956, "longitude": 73.3665758 },
+        "hasMap": "https://www.google.com/maps?cid=11852562558501631222",
+        "priceRange": "₹12,000 to ₹16,000 per night for up to 16 guests",
+        "currenciesAccepted": "INR",
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Swimming pool", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Garden", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Verandah", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Working kitchen", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Hot water geyser", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Home-cooked veg and non-veg food at extra cost", "value": true }
+        ],
+        "containsPlace": {
+          "@type": "House",
+          "name": "Farmhouse at Parab Farms",
+          "numberOfBedrooms": 2,
+          "numberOfBathroomsTotal": 2,
+          "occupancy": { "@type": "QuantitativeValue", "maxValue": 16, "unitText": "guests" }
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "reservations",
+          "telephone": "+91-91679-52143",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "09:00",
+            "closes": "21:00"
+          }
+        },
+        "sameAs": [
+          "https://www.facebook.com/Parab-Farm-Karjat-484431482297066/",
+          "https://www.instagram.com/parab_farmkarjat/"
+        ]
+      }
+    </script>
   </head>
 
   <body>
-    <main>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Icons: Tabler Icons 3.31.0, MIT License, Copyright (c) 2020-2024 Paweł Kuna -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 21v-2a4 4 0 0 0 -3 -3.85"/></symbol>
+      <symbol id="i-bed" viewBox="0 0 24 24"><path d="M7 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M22 17v-3h-20"/><path d="M2 8v9"/><path d="M12 14h10v-2a3 3 0 0 0 -3 -3h-7v5z"/></symbol>
+      <symbol id="i-pool" viewBox="0 0 24 24"><path d="M2 20a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1"/><path d="M2 16a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1"/><path d="M15 12v-7.5a1.5 1.5 0 0 1 3 0"/><path d="M9 12v-7.5a1.5 1.5 0 0 0 -3 0"/><path d="M15 5l-6 0"/><path d="M9 10l6 0"/></symbol>
+      <symbol id="i-food" viewBox="0 0 24 24"><path d="M4 11h16a1 1 0 0 1 1 1v.5c0 1.5 -2.517 5.573 -4 6.5v1a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-1c-1.687 -1.054 -4 -5 -4 -6.5v-.5a1 1 0 0 1 1 -1z"/><path d="M12 4a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2"/><path d="M16 4a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2"/><path d="M8 4a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z"/></symbol>
+      <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M4 11a2 2 0 0 1 2 2v1h12v-1a2 2 0 1 1 4 0v5a1 1 0 0 1 -1 1h-18a1 1 0 0 1 -1 -1v-5a2 2 0 0 1 2 -2z"/><path d="M4 11v-3a3 3 0 0 1 3 -3h10a3 3 0 0 1 3 3v3"/><path d="M12 5v9"/></symbol>
+      <symbol id="i-kitchen" viewBox="0 0 24 24"><path d="M19 3v12h-5c-.023 -3.681 .184 -7.406 5 -12zm0 12v6h-1v-3m-10 -14v17m-3 -17v3a3 3 0 1 0 6 0v-3"/></symbol>
+      <symbol id="i-bath" viewBox="0 0 24 24"><path d="M4 12h16a1 1 0 0 1 1 1v3a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4v-3a1 1 0 0 1 1 -1z"/><path d="M6 12v-7a2 2 0 0 1 2 -2h3v2.25"/><path d="M4 21l1 -1.5"/><path d="M20 21l-1 -1.5"/></symbol>
+      <symbol id="i-hot" viewBox="0 0 24 24"><path d="M4 13.5a4 4 0 1 0 4 0v-8.5a2 2 0 1 0 -4 0v8.5"/><path d="M4 9h4"/><path d="M13 16a4 4 0 1 0 0 -8a4.07 4.07 0 0 0 -1 .124"/><path d="M13 3v1"/><path d="M21 12h1"/><path d="M13 20v1"/><path d="M19.4 5.6l-.7 .7"/><path d="M18.7 17.7l.7 .7"/></symbol>
+      <symbol id="i-verandah" viewBox="0 0 24 24"><path d="M5 11a2 2 0 0 1 2 2v2h10v-2a2 2 0 1 1 4 0v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-4a2 2 0 0 1 2 -2z"/><path d="M5 11v-5a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v5"/><path d="M6 19v2"/><path d="M18 19v2"/></symbol>
+      <symbol id="i-trees" viewBox="0 0 24 24"><path d="M16 5l3 3l-2 1l4 4l-3 1l4 4h-9"/><path d="M15 21l0 -3"/><path d="M8 13l-2 -2"/><path d="M8 12l2 -2"/><path d="M8 21v-13"/><path d="M5.824 16a3 3 0 0 1 -2.743 -3.69a3 3 0 0 1 .304 -4.833a3 3 0 0 1 4.615 -3.707a3 3 0 0 1 4.614 3.707a3 3 0 0 1 .305 4.833a3 3 0 0 1 -2.919 3.695h-4z"/></symbol>
+      <symbol id="i-signal" viewBox="0 0 24 24"><path d="M6 18l0 -3"/><path d="M10 18l0 -6"/><path d="M14 18l0 -9"/><path d="M18 18l0 -12"/></symbol>
+      <symbol id="i-train" viewBox="0 0 24 24"><path d="M21 13c0 -3.87 -3.37 -7 -10 -7h-8"/><path d="M3 15h16a2 2 0 0 0 2 -2"/><path d="M3 6v5h17.5"/><path d="M3 11v4"/><path d="M8 11v-5"/><path d="M13 11v-4.5"/><path d="M3 19h18"/></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="M7 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M17 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M5 17h-2v-6l2 -5h9l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-6m-6 -6h15m-6 0v-5"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z"/><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M16.5 7.5v.01"/></symbol>
+      <symbol id="i-mountain" viewBox="0 0 24 24"><path d="M3 20h18l-6.921 -14.612a2.3 2.3 0 0 0 -4.158 0l-6.921 14.612z"/><path d="M7.5 11l2 2.5l2.5 -2.5l2 3l2.5 -2"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6l6 6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6l-6 6"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6l6 -6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6l16 0"/><path d="M4 12l16 0"/><path d="M4 18l16 0"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><path d="M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"/><path d="M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4z"/><path d="M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5"/></symbol>
+    </svg>
+
+    <header class="header">
+      <div class="wrap">
+        <a class="brand" href="#hero">
+          <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 33v19h30V33" stroke-width="7" />
+            <path class="roof" d="M6 33 32 12l26 21" stroke-width="9" />
+          </svg>
+          <span>Parab Farms</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+          <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu" /></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <ul>
+            <li class="phone-only"><a href="#about">About</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#photos">Photos</a></li>
+            <li class="phone-only"><a href="#food">Food</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#prices">Prices</a></li>
+            <li><a href="#reach">How to reach</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li class="phone-only"><a href="#booking">Booking and contact</a></li>
+            <li class="nav-call">
+              <a class="button button-call" href="tel:+919167952143">
+                <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg> +91 91679 52143
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
       <section class="hero" id="hero">
-        <div class="heroText">
-          <h1
-            class="text-white mt-5 mb-lg-4"
-            data-aos="zoom-in"
-            data-aos-delay="800"
-          >
-            Parab Farms Karjat
+        <div class="hero-photo">
+          <img
+            src="images/photos/pool-sunset-1280.webp"
+            srcset="
+              images/photos/pool-sunset-640.webp   640w,
+              images/photos/pool-sunset-800.webp   800w,
+              images/photos/pool-sunset-960.webp   960w,
+              images/photos/pool-sunset-1280.webp 1280w,
+              images/photos/pool-sunset-1600.webp 1600w
+            "
+            sizes="(min-width: 1170px) 65vw, (min-width: 900px) 760px, 100vw"
+            width="1600"
+            height="1200"
+            alt="The swimming pool at Parab Farms at sunset, with trees and hills behind it"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-text">
+          <h1>
+            <span class="tagline"><span>Feel at Home!</span> <span>Find Your Freedom!</span></span>
+            <span class="hero-line">
+              Parab Farms is a farmhouse in Karjat with pool, garden and cashew orchards, for families and groups.
+            </span>
           </h1>
-
-          <p
-            class="text-secondary-white-color"
-            data-aos="fade-up"
-            data-aos-delay="1000"
-          >
-            <strong
-              >Feel at Home ! Find your Freedom ! at Parab Farms – Karjat
-              !</strong
-            >
-          </p>
+          <a class="button button-call" href="tel:+919167952143">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+            <span>Call Now <span class="call-number">+91 91679 52143</span></span>
+          </a>
+          <p class="hours">Calls 9 am to 9 pm, all days</p>
         </div>
-
-        <div class="videoWrapper">
-          <video
-            autoplay=""
-            loop=""
-            muted=""
-            class="custom-video"
-            poster="images/portfolio/start.jpg"
-          >
-            <source src="videos/start_video.mp4" type="video/mp4" />
-
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="overlay"></div>
       </section>
 
-      <nav class="navbar navbar-expand-lg bg-light shadow-lg">
-        <div class="container">
-          <div style="display: flex; flex-direction: column">
-            <a class="navbar-brand" href="index.html">
-              <strong>Parab Farms, Karjat</strong>
-            </a>
+      <section class="facts" aria-label="Quick facts">
+        <ul class="wrap">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-users" /></svg> Sleeps 16</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-bed" /></svg> 2&nbsp;bedrooms</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pool" /></svg> Pool</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-food" /></svg> <span><span class="keep">Home-cooked</span> food</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg> 80 km from Mumbai</li>
+        </ul>
+      </section>
+
+      <section class="about band" id="about">
+        <div class="wrap">
+          <div>
+            <h2>Welcome to Parab Farms</h2>
+            <p class="lead">
+              Our farmhouse is in Village Kadav, Karjat, about 80 km from Mumbai. It stands on more than an acre of
+              land, with a garden, a swimming pool and cashew orchards.
+            </p>
+            <p class="lead">
+              Come with your family or your friends. Take a dip in the pool, walk under the cashew trees, or just sit on
+              the verandah and relax.
+            </p>
           </div>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
-            aria-controls="navbarNav"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav mx-auto">
-              <li class="nav-item active">
-                <a class="nav-link" href="#hero">Home</a>
-              </li>
+          <div class="about-photo">
+            <img
+              src="images/photos/farmhouse-front-960.webp"
+              srcset="
+                images/photos/farmhouse-front-480.webp   480w,
+                images/photos/farmhouse-front-960.webp   960w,
+                images/photos/farmhouse-front-1400.webp 1400w
+              "
+              sizes="(min-width: 900px) 820px, 125vw"
+              width="1400"
+              height="777"
+              alt="The farmhouse with its red roof, yellow and red pillars, and garden, under a cloudy sky"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
 
-              <li class="nav-item">
-                <a class="nav-link" href="#about">About Us</a>
-              </li>
-
-              <li class="nav-item">
-                <a
-                  class="nav-link"
-                  target="_blank"
-                  href="https://photos.app.goo.gl/SwLZKzY38MUHvYXG6"
-                  >Gallery</a
-                >
-              </li>
-
-              <li class="nav-item">
-                <a class="nav-link" href="#booking">Booking</a>
-              </li>
-
-              <li class="nav-item">
-                <a class="nav-link" href="#contact">Contact Us</a>
-              </li>
-
-              <li class="nav-item">
-                <div style="display: flex; padding: 6px 15px">
-                  <a
-                    href="https://www.facebook.com/Parab-Farm-Karjat-484431482297066/"
-                    target="_blank"
-                    class="social-icon-link bi-facebook"
-                  ></a>
-                  <a
-                    href="https://www.instagram.com/parab_farmkarjat/?utm_medium=copy_link"
-                    target="_blank"
-                    class="social-icon-link bi-instagram"
-                  ></a>
-                  <a
-                    href="https://wa.me/919167952143"
-                    target="_blank"
-                    class="social-icon-link bi-whatsapp"
-                  ></a>
-                  <a
-                    href="tel:+91 91679 52143"
-                    target="_blank"
-                    class="social-icon-link bi-telephone"
-                  ></a>
-                </div>
-              </li>
+      <section class="rooms tint band" id="rooms">
+        <div class="wrap">
+          <div>
+            <h2>Rooms and amenities</h2>
+            <p class="lead">The farmhouse sleeps up to 16 guests.</p>
+            <ul class="amenities">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bed" /></svg> 2 independent bedrooms</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-sofa" /></svg> Large living room</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-kitchen" /></svg> Working kitchen</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bath" /></svg> 2 washrooms</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-hot" /></svg> Geyser for hot water</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-verandah" /></svg> Large verandah</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-pool" /></svg> Swimming pool</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-trees" /></svg> Garden and cashew orchards</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-signal" /></svg> Mobile phone and data signal</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-food" /></svg> Home-cooked food at extra cost</li>
             </ul>
           </div>
-        </div>
-      </nav>
 
-      <section class="pb-0" id="about">
-        <div class="container pb-lg-5">
-          <div class="row">
-            <div class="col-12">
-              <h2 class="mb-3" data-aos="fade-up">PARAB FARM WELCOMES YOU!!</h2>
-            </div>
-
-            <div class="col-lg-6 col-12 mt-3 mb-lg-5">
-              <p class="me-4" data-aos="fade-up" data-aos-delay="300">
-                Spread out in more than an acre, the Parab Farm is conveniently
-                located some 80 km from Mumbai in the village of Kadav near
-                Karjat. A very short drive from the Train Station at Bhivpuri
-                will take you to Parab Farms. Alternatively, you can drive in
-                your vehicle from Mumbai.
-                <br /><br />
-                This is an ideal place where you can relax, rejuvenate, read,
-                write, paint, go for idyllic walks, and basically unwind in the
-                crisp air amidst nature.
-                <br /><br />
-                Trailheads to popular treks like the famous Buddhist Caves of
-                Kondana, Bhimashankar, and the Peth Fort are about half an
-                hour’s drive from the farmhouse. Matheran is about 17kms from
-                the place.
-                <br /><br />
-                The Best time to visit would be during the monsoons from Mid
-                -June to September and later during winter from November to
-                January.
-              </p>
-            </div>
-
-            <div class="col-lg-6 col-12 mt-lg-3 mb-lg-5">
-              <p data-aos="fade-up" data-aos-delay="500">
-                There is a Farm House which has two independent bedrooms a large
-                living room with a fully functional kitchen besides two
-                washrooms. The place is located in a beautiful well-maintained
-                garden with a swimming pool. Rooms have comfortable beds, clean
-                linen, and sunshine streaming in through the windows overlooking
-                cashew orchards.
-                <br /><br />
-                The bathroom is a modern one with a geyser attached. The rooms
-                open out to a large verandah where you can sit and relax, else
-                enjoy a dip in the pool.
-                <br /><br />
-                A big group of sixteen can easily be accommodated in the
-                farmhouse. We also serve home-cooked Vegetarian and
-                Non-Vegetarian food at a reasonable price.
-                <br /><br />
-                You will have a cellular phone and data signal in case you want
-                to stay connected.
-              </p>
-            </div>
+          <div class="room-photos">
+            <a class="photo" href="images/photos/living-room-670.webp" data-caption="Living room">
+              <img
+                src="images/photos/living-room-670.webp"
+                srcset="images/photos/living-room-480.webp 480w, images/photos/living-room-670.webp 670w"
+                sizes="(min-width: 900px) 390px, (min-width: 600px) 42vw, 49vw"
+                width="670"
+                height="1024"
+                alt="Large living room with a shiny tiled floor, warm ceiling lights and two fridges"
+                loading="lazy"
+              />
+              <span class="photo-label">Living room</span>
+            </a>
+            <a class="photo" href="images/photos/bedroom-one-1400.webp" data-caption="Bedroom">
+              <img
+                src="images/photos/bedroom-one-960.webp"
+                srcset="
+                  images/photos/bedroom-one-480.webp   480w,
+                  images/photos/bedroom-one-960.webp   960w,
+                  images/photos/bedroom-one-1400.webp 1400w
+                "
+                sizes="(min-width: 900px) 430px, (min-width: 600px) 54vw, 55vw"
+                width="1400"
+                height="1134"
+                alt="Bedroom with a double bed, a peacock bedsheet and orange curtains"
+                loading="lazy"
+              />
+              <span class="photo-label">Bedroom</span>
+            </a>
+            <a class="photo" href="images/photos/bedroom-two-662.webp" data-caption="Second bedroom">
+              <img
+                src="images/photos/bedroom-two-662.webp"
+                srcset="images/photos/bedroom-two-480.webp 480w, images/photos/bedroom-two-662.webp 662w"
+                sizes="(min-width: 900px) 230px, (min-width: 600px) 27vw, 52vw"
+                width="662"
+                height="922"
+                alt="Second bedroom with a single bed below a wide window"
+                loading="lazy"
+              />
+              <span class="photo-label">Second bedroom</span>
+            </a>
+            <a class="photo" href="images/photos/kitchen-580.webp" data-caption="Kitchen">
+              <img
+                src="images/photos/kitchen-580.webp"
+                srcset="images/photos/kitchen-480.webp 480w, images/photos/kitchen-580.webp 580w"
+                sizes="(min-width: 900px) 290px, (min-width: 600px) 29vw, 46vw"
+                width="580"
+                height="609"
+                alt="Kitchen with a gas stove, a black counter and orange cupboards"
+                loading="lazy"
+              />
+              <span class="photo-label">Kitchen</span>
+            </a>
           </div>
         </div>
       </section>
 
-      <section class="booking" id="booking">
-        <div class="container">
-          <div class="row">
-            <div class="col-12">
-              <h2 class="mb-3" data-aos="fade-up">For Booking</h2>
-            </div>
-            <div class="col-lg-6 col-12 mt-3 mb-lg-5">
-              <p class="me-4" data-aos="fade-up" data-aos-delay="300">
-                For Booking contact us on
-                <a href="tel:+91 91679 52143" class="social-icon-link">
-                  +91 91679 52143
-                </a>
-                <br /><br />
-                Please call or WhatsApp us any time between 9 am to 9 pm on
-                Monday to Friday. Payments and booking to be only done on call.
-              </p>
-            </div>
+      <section class="photos band" id="photos">
+        <div class="wrap">
+          <h2>Photos of the farm</h2>
+          <p class="lead">Tap any photo to see it bigger.</p>
+          <div class="gallery">
+            <a
+              class="photo big"
+              href="images/photos/farmhouse-pool-1079.webp"
+              data-caption="The pool, looking towards the farmhouse"
+            >
+              <img
+                src="images/photos/farmhouse-pool-1079.webp"
+                srcset="images/photos/farmhouse-pool-480.webp 480w, images/photos/farmhouse-pool-1079.webp 1079w"
+                sizes="(min-width: 900px) 730px, (min-width: 600px) 62vw, 112vw"
+                width="1079"
+                height="793"
+                alt="Blue swimming pool with the farmhouse behind it, under a cloudy sky"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo tall" href="images/photos/garden-path-893.webp" data-caption="The garden path to the farmhouse">
+              <img
+                src="images/photos/garden-path-480.webp"
+                srcset="images/photos/garden-path-480.webp 480w, images/photos/garden-path-893.webp 893w"
+                sizes="(min-width: 900px) 345px, (min-width: 600px) 30vw, 53vw"
+                width="893"
+                height="1389"
+                alt="Sunlit garden path with green plants on both sides, leading to the farmhouse"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo tall" href="images/photos/garden-flowers-1400.webp" data-caption="Flowers in the garden">
+              <img
+                src="images/photos/garden-flowers-tall-360.webp"
+                srcset="images/photos/garden-flowers-tall-360.webp 360w, images/photos/garden-flowers-tall-600.webp 600w"
+                sizes="(min-width: 900px) 295px, (min-width: 600px) 26vw, 46vw"
+                width="600"
+                height="1091"
+                alt="Pink and white flowers beside a red garden border"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo wide" href="images/photos/farm-gate-1400.webp" data-caption="The farm gate and the road in">
+              <img
+                src="images/photos/farm-gate-wide-720.webp"
+                srcset="images/photos/farm-gate-wide-720.webp 720w, images/photos/farm-gate-wide-1200.webp 1200w"
+                sizes="(min-width: 900px) 590px, (min-width: 600px) 47vw, 92vw"
+                width="1200"
+                height="585"
+                alt="Red farm gate with the farm name painted in Marathi, and a tree-lined road beyond it"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo" href="images/photos/cashew-fruit-1078.webp" data-caption="Cashew fruits on the tree">
+              <img
+                src="images/photos/cashew-fruit-square-360.webp"
+                srcset="images/photos/cashew-fruit-square-360.webp 360w, images/photos/cashew-fruit-square-600.webp 600w"
+                sizes="(min-width: 900px) 290px, (min-width: 600px) 24vw, 46vw"
+                width="600"
+                height="544"
+                alt="Ripe red and yellow cashew fruits hanging from a branch, each with a nut below it"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo tall" href="images/photos/white-flowers-1079.webp" data-caption="White star-shaped flowers">
+              <img
+                src="images/photos/white-flowers-tall-360.webp"
+                srcset="images/photos/white-flowers-tall-360.webp 360w, images/photos/white-flowers-tall-600.webp 600w"
+                sizes="(min-width: 900px) 295px, (min-width: 600px) 26vw, 46vw"
+                width="600"
+                height="1086"
+                alt="White star-shaped flowers among green leaves"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo" href="images/photos/cashew-nuts-1079.webp" data-caption="Cashew nuts on the tree">
+              <img
+                src="images/photos/cashew-nuts-480.webp"
+                srcset="images/photos/cashew-nuts-480.webp 480w, images/photos/cashew-nuts-1079.webp 1079w"
+                sizes="(min-width: 900px) 325px, (min-width: 600px) 28vw, 50vw"
+                width="1079"
+                height="870"
+                alt="Green cashew nuts growing on a branch"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo" href="images/photos/verandah-view-1080.webp" data-caption="View from the verandah steps">
+              <img
+                src="images/photos/verandah-view-square-360.webp"
+                srcset="images/photos/verandah-view-square-360.webp 360w, images/photos/verandah-view-square-600.webp 600w"
+                sizes="(min-width: 900px) 290px, (min-width: 600px) 24vw, 46vw"
+                width="600"
+                height="600"
+                alt="Garden path with round lamps and green plants, seen from the red verandah steps"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo" href="images/photos/white-flower-bunch-1078.webp" data-caption="White flowers in bloom">
+              <img
+                src="images/photos/white-flower-bunch-360.webp"
+                srcset="
+                  images/photos/white-flower-bunch-360.webp  360w,
+                  images/photos/white-flower-bunch-600.webp  600w,
+                  images/photos/white-flower-bunch-1078.webp 1078w
+                "
+                sizes="(min-width: 900px) 290px, (min-width: 600px) 24vw, 46vw"
+                width="1078"
+                height="1041"
+                alt="Bunch of white flowers with green leaves"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo tall" href="images/photos/cashew-trees-1400.webp" data-caption="The cashew orchard">
+              <img
+                src="images/photos/cashew-trees-tall-360.webp"
+                srcset="images/photos/cashew-trees-tall-360.webp 360w, images/photos/cashew-trees-tall-600.webp 600w"
+                sizes="(min-width: 900px) 295px, (min-width: 600px) 26vw, 46vw"
+                width="600"
+                height="1091"
+                alt="Cashew trees with low, spreading branches in the orchard"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo wide" href="images/photos/farmhouse-garden-1061.webp" data-caption="The farmhouse and garden">
+              <img
+                src="images/photos/farmhouse-garden-1061.webp"
+                srcset="images/photos/farmhouse-garden-480.webp 480w, images/photos/farmhouse-garden-1061.webp 1061w"
+                sizes="(min-width: 900px) 590px, (min-width: 600px) 47vw, 92vw"
+                width="1061"
+                height="695"
+                alt="Farmhouse with a red roof and yellow and red pillars, seen from the garden"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo tall" href="images/photos/banana-plant-1079.webp" data-caption="Bananas growing on the farm">
+              <img
+                src="images/photos/banana-plant-480.webp"
+                srcset="images/photos/banana-plant-480.webp 480w, images/photos/banana-plant-1079.webp 1079w"
+                sizes="(min-width: 900px) 380px, (min-width: 600px) 32vw, 58vw"
+                width="1079"
+                height="1535"
+                alt="Large bunch of green bananas on a banana plant"
+                loading="lazy"
+              />
+            </a>
+            <a class="photo wide" href="images/photos/pool-evening-1400.webp" data-caption="Sunset at the pool">
+              <img
+                src="images/photos/pool-evening-960.webp"
+                srcset="
+                  images/photos/pool-evening-480.webp   480w,
+                  images/photos/pool-evening-960.webp   960w,
+                  images/photos/pool-evening-1400.webp 1400w
+                "
+                sizes="(min-width: 900px) 590px, (min-width: 600px) 47vw, 92vw"
+                width="1400"
+                height="684"
+                alt="The sun setting behind trees and hills, reflected in the pool"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
       </section>
 
-      <section class="contact" id="contact">
-        <div class="container">
-          <div class="row">
-            <div class="col-12">
-              <h2 class="mb-3" data-aos="fade-up">Find Us At</h2>
+      <section class="food band" id="food">
+        <div class="wrap">
+          <div>
+            <h2><span class="keep">Home-cooked</span> food</h2>
+            <p class="lead">
+              We serve home-cooked meals at the farm. Food is not included in the stay price, so tell us what you would
+              like when you call.
+            </p>
+          </div>
+          <ul class="diet">
+            <li><span class="mark" aria-hidden="true"></span> Veg</li>
+            <li><span class="mark mark-nonveg" aria-hidden="true"></span> Non-veg</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band" id="nearby">
+        <div class="wrap">
+          <h2>Things to do nearby</h2>
+          <p class="lead">Go for a trek, or take a day trip from the farm.</p>
+          <ul class="places">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-mountain" /></svg>
+              <h3>Kondana Caves</h3>
+              <p>Trek starts about 30 min away by car</p>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-mountain" /></svg>
+              <h3>Bhimashankar</h3>
+              <p>Trek starts about 30 min away by car</p>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-mountain" /></svg>
+              <h3>Peth Fort</h3>
+              <p>Trek starts about 30 min away by car</p>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-trees" /></svg>
+              <h3>Matheran</h3>
+              <p>About 17 km away</p>
+            </li>
+          </ul>
+          <div class="season">
+            <div>
+              <h3>Best time to visit</h3>
+              <p>Mid-June to September for the monsoon, and November to January for winter.</p>
             </div>
-            <div class="col-lg-6 col-12 mt-3 mb-lg-5">
-              <p
-                class="me-4 social-icon-link bi-pin-map"
-                data-aos="fade-up"
-                data-aos-delay="300"
-              >
-                Parab Farms, Kadav-Chandai Road village-Kadav, Karjat,
-                Maharashtra 410201, India
-              </p>
+            <ol class="months" aria-hidden="true">
+              <li class="good">Jan</li>
+              <li>Feb</li>
+              <li>Mar</li>
+              <li>Apr</li>
+              <li>May</li>
+              <li class="half">Jun</li>
+              <li class="good">Jul</li>
+              <li class="good">Aug</li>
+              <li class="good">Sep</li>
+              <li>Oct</li>
+              <li class="good">Nov</li>
+              <li class="good">Dec</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="prices tint band" id="prices">
+        <div class="wrap">
+          <h2>Prices</h2>
+          <div class="price-list">
+            <div class="price">
+              <h3>Monday to Friday</h3>
+              <p class="amount">₹12,000 <small>per night</small></p>
+              <p>For up to 16 guests. Extra guests are ₹400 each.</p>
             </div>
-            <div class="col-lg-6 col-12 mt-lg-3 mb-lg-5">
-              <p data-aos="fade-up" data-aos-delay="500">
-                <a
-                  href="tel:+91 91679 52143"
-                  class="social-icon-link bi-telephone"
-                >
-                  +91 91679 52143
-                </a>
-              </p>
+            <div class="price price-weekend">
+              <h3>Saturday, Sunday and celebrations</h3>
+              <p class="amount">₹16,000 <small>per night</small></p>
+              <p>For up to 16 guests. Extra guests are ₹500 each.</p>
             </div>
           </div>
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.241153632697!2d73.3666243!3d18.964954300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7fa2138de1617%3A0xa47cc2d97195b4f6!2sParab&#39;s%20Farmhouse!5e0!3m2!1sen!2sin!4v1703917987434!5m2!1sen!2sin"
-            width="100%"
-            height="400"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-          ></iframe>
+          <ul class="price-notes">
+            <li>Food is not included. <span class="keep">Home-cooked</span> meals cost extra.</li>
+            <li>More than 16 guests? Please check with us on call first.</li>
+            <li>We confirm check-in and <span class="keep">check-out</span> times on call.</li>
+          </ul>
+          <a class="button button-call" href="tel:+919167952143">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+            <span>Call to book <span class="call-number">+91 91679 52143</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="reach band" id="reach">
+        <div class="wrap">
+          <div>
+            <h2>How to reach</h2>
+            <ul class="ways">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-train" /></svg>
+                <h3>By train</h3>
+                <p>Get down at Bhivpuri station. The farm is a short drive from there.</p>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-car" /></svg>
+                <h3>By car</h3>
+                <p>The farm is about 80 km from Mumbai. Coming from Pune? Open the map for your route.</p>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+                <h3>Address</h3>
+                <p>Parab Farms, Kadav-Chandai Road, Village Kadav, Karjat, Maharashtra 410201</p>
+              </li>
+            </ul>
+            <a
+              class="button button-plain"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=Parab+Farms+Karjat&amp;destination_place_id=ChIJFxbeOCH65zsR9rSVcdnCfKQ"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#i-route" /></svg> Get directions
+            </a>
+          </div>
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.241153632697!2d73.3666243!3d18.964954300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7fa2138de1617%3A0xa47cc2d97195b4f6!2sParab%20Farms%20Karjat!5e0!3m2!1sen!2sin!4v1703917987434!5m2!1sen!2sin"
+              title="Google Map showing Parab Farms, Karjat"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq tint band" id="faq">
+        <div class="wrap">
+          <h2>Questions guests ask</h2>
+          <div>
+            <details>
+              <summary>How do I book? <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg></summary>
+              <p>
+                Call us on <a href="tel:+919167952143" class="keep">+91 91679 52143</a>, 9 am to 9 pm on any day. Tell us
+                your dates and number of guests. We confirm the booking and payment on the call.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Is food included in the price? <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+              </summary>
+              <p>No. Home-cooked veg and non-veg food is available at extra cost. Tell us what you need when you call.</p>
+            </details>
+            <details>
+              <summary>
+                How many guests can stay? <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+              </summary>
+              <p>
+                The farmhouse sleeps up to 16, and the price covers 16 guests. Extra guests are ₹400 each from Monday to
+                Friday, and ₹500 each on Saturday, Sunday and celebrations. If you are more than 16, please check with us
+                on call first.
+              </p>
+            </details>
+            <details>
+              <summary>
+                <span>What are the check-in and <span class="keep">check-out</span> times?</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+              </summary>
+              <p>We confirm the times with you when you call to book.</p>
+            </details>
+            <details>
+              <summary>Is there hot water? <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg></summary>
+              <p>Yes, there is a geyser.</p>
+            </details>
+            <details>
+              <summary>
+                Will my phone work at the farm? <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+              </summary>
+              <p>Yes. You will have mobile phone and data signal at the farm.</p>
+            </details>
+            <details>
+              <summary>Can we come by train? <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg></summary>
+              <p>Yes. Get down at Bhivpuri station. The farm is a short drive from there.</p>
+            </details>
+          </div>
         </div>
       </section>
     </main>
-    <!-- JAVASCRIPT FILES -->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/jquery.sticky.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="js/magnific-popup-options.js"></script>
-    <script src="js/scrollspy.min.js"></script>
-    <script src="js/custom.js"></script>
+
+    <footer class="booking band" id="booking">
+      <div class="wrap">
+        <div class="booking-photo">
+          <img
+            src="images/photos/evening-lamps-960.webp"
+            srcset="
+              images/photos/evening-lamps-480.webp   480w,
+              images/photos/evening-lamps-960.webp   960w,
+              images/photos/evening-lamps-1400.webp 1400w
+            "
+            sizes="(min-width: 900px) 440px, 100vw"
+            width="1400"
+            height="1755"
+            alt="Round lamps lighting the garden path at Parab Farms in the evening"
+            loading="lazy"
+          />
+        </div>
+        <div>
+          <h2>Call us to book</h2>
+          <ol class="steps">
+            <li>Call us with your dates and the number of guests.</li>
+            <li>We confirm your booking and payment on the call.</li>
+          </ol>
+          <a class="number" href="tel:+919167952143">+91 91679 52143</a>
+          <p>Calls 9 am to 9 pm, all days. Bookings and payments are confirmed on call only.</p>
+          <a class="button button-call" href="tel:+919167952143">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+            <span>Call Now</span>
+          </a>
+        </div>
+        <div class="contact" id="contact">
+          <address>
+            <strong>Parab Farms, Karjat</strong>
+            Kadav-Chandai Road, Village Kadav, Karjat, Maharashtra 410201
+          </address>
+          <div class="social">
+            <a href="https://www.facebook.com/Parab-Farm-Karjat-484431482297066/" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-facebook" /></svg> Facebook
+            </a>
+            <a href="https://www.instagram.com/parab_farmkarjat/" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-instagram" /></svg> Instagram
+            </a>
+          </div>
+          <!-- js/site.js keeps the year current. The one written here shows when JavaScript is off. -->
+          <p class="copyright">© <span id="year">2027</span> Parab Farms. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Phones only: always within reach of the thumb -->
+    <div class="call-bar">
+      <a class="button button-call" href="tel:+919167952143">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+        <span>Call Now <span class="call-number">+91 91679 52143</span></span>
+      </a>
+    </div>
+
+    <dialog class="viewer" id="viewer" aria-label="Photo viewer">
+      <div class="viewer-track"></div>
+      <p class="viewer-count" aria-live="polite"></p>
+      <button class="viewer-prev" type="button" aria-label="Previous photo">
+        <svg class="icon" aria-hidden="true"><use href="#i-left" /></svg>
+      </button>
+      <button class="viewer-next" type="button" aria-label="Next photo">
+        <svg class="icon" aria-hidden="true"><use href="#i-right" /></svg>
+      </button>
+      <button class="viewer-close" type="button" aria-label="Close photos">
+        <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+      </button>
+    </dialog>
   </body>
 </html>
