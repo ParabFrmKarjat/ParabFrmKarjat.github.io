@@ -1035,6 +1035,11 @@ h3 {
   min-height: 44px;
 }
 
+.copyright {
+  grid-column: 1 / -1;
+  font-size: 1rem;
+}
+
 /* Call bar on phones */
 
 .call-bar {

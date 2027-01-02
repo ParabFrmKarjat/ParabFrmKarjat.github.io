@@ -1,7 +1,11 @@
-// Parab Farms: phone menu, sticky call bar and photo viewer. No libraries.
+// Parab Farms: copyright year, phone menu, sticky call bar and photo viewer. No libraries.
 // The page still works without this file: links, buttons, FAQ and photos are plain HTML.
 (() => {
   "use strict";
+
+  // Copyright year
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 
   // Phone menu
   const menuButton = document.querySelector(".menu-button");
