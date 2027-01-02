@@ -26,22 +26,23 @@
 
   /* Colours. Change them here and the whole page follows. */
   --page: #ffffff; /* page background */
-  --tint: #e9f4f6; /* every second band */
-  --ink: #12303a; /* text */
-  --soft: #456069; /* lighter text */
-  --head: #0a4254; /* headings */
-  --line: rgb(10 66 84 / 0.16);
-  --deep: #0b4f64; /* strong bands: top, gallery, booking */
-  --on-deep: #ffffff;
-  --glow: #ffcf96; /* prices and phone number on strong bands */
-  --line-deep: rgb(255 255 255 / 0.22);
-  --accent: #0c7489; /* icons and plain buttons */
+  --tint: #f5f7f3; /* every second band */
+  --ink: #1d2620; /* text */
+  --soft: #4c5a51; /* lighter text */
+  --head: #1c3526; /* headings */
+  --line: rgb(28 53 38 / 0.16);
+  --deep: #e1ebdf; /* soft green bands: top, gallery, booking */
+  --on-deep: #1c3526;
+  --glow: #14693a; /* prices and phone number on soft green bands */
+  --line-deep: rgb(28 53 38 / 0.22);
+  --accent: #35594a; /* icons and plain buttons */
   --on-accent: #ffffff;
-  --bright: #c5e8ec; /* quick facts and food */
-  --on-bright: #0a3f50;
-  --call: #ff7d3b; /* call buttons only, so that calling always stands out */
-  --call-hover: #ff965f;
-  --on-call: #2a1003;
+  --bright: #f5ead3; /* quick facts */
+  --on-bright: #3a2f1a;
+  --food: #c3dabe; /* food band, a step darker than the gallery above it */
+  --call: #117d3c; /* call buttons only, so that calling always stands out */
+  --call-hover: #0d6630;
+  --on-call: #ffffff;
 
   --display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
   --body: "Mukta", system-ui, "Segoe UI", Roboto, sans-serif;
@@ -593,10 +594,6 @@ h3 {
   color: var(--on-deep);
 }
 
-.food h2 {
-  color: var(--on-bright);
-}
-
 .photos .lead {
   color: inherit;
 }
@@ -625,8 +622,8 @@ h3 {
 /* Food */
 
 .food {
-  background: var(--bright);
-  color: var(--on-bright);
+  background: var(--food);
+  color: var(--head);
 }
 
 .food .wrap {
